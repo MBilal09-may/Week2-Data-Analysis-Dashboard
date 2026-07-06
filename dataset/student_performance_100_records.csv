@@ -1,0 +1,103 @@
+Student_ID,Gender,Age,Study_Hours_Per_Week,Attendance_Percentage,Previous_Score,Parental_Education_Level,Internet_Access,Extracurricular_Activities,Sleep_Hours,Final_Exam_Score,Pass_Fail
+S001,Male,17,12,85,68,Bachelor,Yes,Yes,7,72,Pass
+S002,Female,16,15,92,74,Master,Yes,No,8,81,Pass
+S003,Male,18,8,70,60,High School,No,Yes,6,58,Fail
+S004,Female,17,20,95,88,Master,Yes,Yes,8,90,Pass
+S005,Male,16,5,65,55,High School,No,No,5,49,Fail
+S006,Female,18,14,88,70,Bachelor,Yes,Yes,7,76,Pass
+S007,Male,17,10,80,65,Bachelor,Yes,No,6,67,Pass
+S008,Female,16,18,93,85,Master,Yes,Yes,8,89,Pass
+S009,Male,18,7,72,58,High School,No,Yes,6,54,Fail
+S010,Female,17,16,90,78,Bachelor,Yes,No,7,82,Pass
+S011,Male,16,11,75,59,High School,Yes,Yes,9,63,Pass
+S012,Male,16,5,73,59,Master,Yes,Yes,9,55,Fail
+S013,Male,17,21,77,45,High School,No,No,7,60,Pass
+S014,Male,17,6,65,69,High School,No,No,9,54,Fail
+S015,Male,18,17,94,52,Bachelor,Yes,No,9,70,Pass
+S016,Male,18,5,62,87,High School,No,Yes,6,55,Fail
+S017,Female,17,17,100,68,High School,No,No,6,76,Pass
+S018,Male,18,23,70,79,Master,Yes,Yes,8,84,Pass
+S019,Female,18,25,95,59,Master,No,Yes,6,73,Pass
+S020,Female,17,11,64,58,Master,No,Yes,8,59,Fail
+S021,Female,16,11,68,60,Master,No,,9,61,Pass
+S022,Female,16,7,92,76,High School,Yes,Yes,6,62,Pass
+S023,Female,18,5,84,69,Master,No,No,9,50,Fail
+S024,Male,18,20,77,94,Master,No,Yes,7,90,Pass
+S025,Male,17,3,76,77,High School,Yes,No,9,55,Fail
+S026,Male,17,8,94,94,Master,Yes,No,8,67,Pass
+S027,Male,17,12,75,48,High School,Yes,Yes,8,48,Fail
+S028,Male,16,24,90,80,High School,No,No,6,85,Pass
+S029,Female,17,24,83,73,Master,No,Yes,6,81,Pass
+S030,Male,17,3,97,80,High School,Yes,Yes,5,56,Fail
+S031,Male,16,4,81,49,Master,Yes,No,8,45,Fail
+S032,Male,18,21,96,75,High School,No,No,6,77,Pass
+S033,Male,18,16,82,72,Bachelor,No,Yes,5,65,Pass
+S034,Female,18,13,66,60,High School,Yes,No,6,64,Pass
+S035,Male,17,17,75,49,Bachelor,Yes,Yes,9,53,Fail
+S036,Male,16,8,86,76,Bachelor,Yes,No,5,62,Pass
+S037,Female,16,15,76,95,Bachelor,No,No,9,86,Pass
+S038,Male,16,12,73,48,Master,Yes,No,5,47,Fail
+S039,Female,18,19,70,48,Master,Yes,Yes,5,55,Fail
+S040,Male,17,6,96,60,Master,Yes,Yes,8,66,Pass
+S041,Female,17,9,80,60,Bachelor,No,Yes,7,63,Pass
+S042,Female,16,3,89,84,Master,Yes,Yes,9,61,Pass
+S043,Female,16,14,64,60,Bachelor,No,Yes,8,60,Pass
+S044,Male,18,20,79,87,High School,Yes,No,5,77,Pass
+S045,Male,17,12,98,58,Master,No,Yes,7,73,Pass
+S046,Female,17,4,65,85,,No,Yes,5,61,Pass
+S047,Male,18,11,70,92,Bachelor,No,Yes,5,66,Pass
+S048,Male,18,4,83,82,Master,Yes,No,6,55,Fail
+S049,Female,17,4,82,58,Master,Yes,Yes,7,56,Fail
+S050,Male,16,8,71,71,High School,Yes,No,8,58,Fail
+S051,Female,16,25,66,69,High School,No,Yes,6,83,Pass
+S052,Female,17,10,74,46,Master,Yes,No,7,51,Fail
+S053,Male,17,14,92,70,Master,No,Yes,5,71,Pass
+S054,Male,18,11,62,51,Master,No,No,7,56,Fail
+S055,Male,17,21,72,61,High School,No,Yes,9,68,Pass
+S056,Female,17,5,81,84,Bachelor,Yes,No,9,65,Pass
+S057,Female,17,15,78,80,High School,Yes,No,8,70,Pass
+S058,Female,17,20,60,64,Bachelor,Yes,No,9,69,Pass
+S059,Female,17,17,73,77,Bachelor,Yes,Yes,7,81,Pass
+S060,Female,16,10,79,59,High School,Yes,Yes,5,57,Fail
+S061,Female,18,5,89,,Master,Yes,No,8,64,Pass
+S062,Male,16,23,60,93,High School,No,Yes,6,92,Pass
+S063,Female,16,20,75,52,Bachelor,Yes,No,9,68,Pass
+S064,Female,18,19,87,80,Bachelor,Yes,No,8,80,Pass
+S065,Male,18,11,93,76,Master,Yes,No,8,64,Pass
+S066,Female,16,11,81,65,Master,Yes,Yes,6,61,Pass
+S067,Female,18,7,73,49,Bachelor,No,No,9,54,Fail
+S068,Female,16,9,86,69,Master,Yes,No,8,55,Fail
+S069,Female,17,15,86,79,Master,Yes,No,6,75,Pass
+S070,Female,17,3,84,66,Master,No,Yes,8,50,Fail
+S071,Male,17,21,96,87,High School,Yes,No,6,94,Pass
+S072,Male,16,11,84,65,High School,No,No,7,67,Pass
+S073,Female,17,11,65,75,High School,Yes,No,6,57,Fail
+S074,Male,16,10,72,46,Master,Yes,Yes,6,57,Fail
+S075,Male,18,9,89,89,Bachelor,No,Yes,9,68,Pass
+S076,Male,17,6,97,46,Bachelor,No,No,6,46,Fail
+S077,Male,16,25,79,88,Master,Yes,Yes,7,94,Pass
+S078,Female,16,19,81,45,Bachelor,No,Yes,8,66,Pass
+S079,Female,18,7,87,56,Master,No,No,8,60,Pass
+S080,Female,17,10,65,62,Bachelor,Yes,No,9,60,Pass
+S081,Female,16,18,80,56,Bachelor,Yes,No,7,68,Pass
+S082,Female,18,25,77,80,High School,Yes,Yes,6,90,Pass
+S083,Female,18,10,90,86,Master,No,No,5,67,Pass
+S084,Female,16,15,75,64,Master,No,No,9,73,Pass
+S085,Female,17,20,81,67,Master,No,No,7,74,Pass
+S086,Male,16,9,80,52,Master,Yes,Yes,6,61,Pass
+S087,Female,18,21,93,83,Bachelor,Yes,Yes,7,84,Pass
+S088,Female,16,12,60,90,Master,Yes,No,5,62,Pass
+S089,Female,18,7,100,93,Bachelor,Yes,Yes,9,76,Pass
+S090,Female,17,17,81,56,High School,No,No,5,59,Fail
+S091,Female,17,5,96,85,Master,Yes,Yes,6,69,Pass
+S092,Male,16,6,95,93,Bachelor,Yes,No,8,78,Pass
+S093,Female,18,16,79,81,Master,Yes,Yes,6,73,Pass
+S094,Female,18,5,70,60,High School,Yes,Yes,5,55,Fail
+S095,Female,18,22,90,63,High School,Yes,No,7,83,Pass
+S096,Male,18,10,76,95,Master,Yes,No,5,72,Pass
+S097,Male,17,7,64,48,High School,No,No,8,41,Fail
+S098,Female,18,12,85,62,Master,No,No,5,56,Fail
+S099,Female,18,13,98,61,High School,Yes,Yes,9,59,Fail
+S100,Female,18,4,71,75,Master,No,No,6,61,Pass
+S015,Male,18,17,94,52,Bachelor,Yes,No,9,70,Pass
+S040,Male,17,6,96,60,Master,Yes,Yes,8,66,Pass

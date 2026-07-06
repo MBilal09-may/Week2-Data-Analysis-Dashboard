@@ -3,7 +3,7 @@ import streamlit as st
 import pandas as pd
 import seaborn as sns
 import matplotlib.pyplot as plt
-df = pd.read_csv("D:\Week2-Data-Analysis-Dashboard\dataset\student_performance_100_records.csv")
+df = pd.read_csv("D:\Week2-Data-Analysis-Dashboard\data\student_performance_100_records.csv")
 
 #A function to make HomePage
 def homepage():
